@@ -1,0 +1,6 @@
+windows command line
+sass --watch "D:\Web Design Envato - Batch\sass-learn\sass\main.scss":"D:\Web Design Envato - Batch\sass-learn\css\style.css"
+
+
+ubuntu command line
+sass --watch assets/scss/main.scss:assets/css/style.css
